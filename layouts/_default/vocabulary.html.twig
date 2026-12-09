@@ -1,0 +1,15 @@
+{% extends ['page.html.twig', '_default/page.html.twig'] %}
+
+          {#- terms of the vocabulary (e.g. `/tags/`), as cards with their number of pages ~#}
+          {%- block after_content ~%}
+          {%- if page.terms is defined and page.terms|length > 0 ~%}
+          <nav class="leon-cards mt-10" aria-label="{{ page.title }}">
+            {%- for term in page.terms ~%}
+            <a href="{{ url(term.id, {language: site.language}) }}" class="leon-card">
+              <span class="leon-card-title">{{ term.name }}</span>
+              <span class="leon-card-description">{{ '{1} %count% page|]1,Inf[ %count% pages'|trans({'%count%': term|length}) }}</span>
+            </a>
+            {%- endfor ~%}
+          </nav>
+          {%- endif ~%}
+          {%- endblock after_content ~%}
