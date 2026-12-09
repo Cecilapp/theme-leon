@@ -24,17 +24,5 @@
             {%- endfor ~%}
           </nav>
           {%- endif ~%}
-          {#- taxonomy pages (vocabulary and terms) ~#}
-          {%- elseif page.pages is defined and page.pages|length > 0 ~%}
-          <nav class="leon-cards mt-10" aria-label="{{ page.title }}">
-            {%- for child in page.pages ~%}
-            <a href="{{ url(child) }}" class="leon-card">
-              <span class="leon-card-title">{{ child.title }}</span>
-              {%- if child.description is defined and child.description ~%}
-              <span class="leon-card-description">{{ child.description }}</span>
-              {%- endif ~%}
-            </a>
-            {%- endfor ~%}
-          </nav>
           {%- endif ~%}
           {%- endblock after_content ~%}

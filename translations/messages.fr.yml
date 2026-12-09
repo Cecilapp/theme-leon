@@ -31,6 +31,7 @@
 "Previous and next pages": "Pages précédente et suivante"
 "Previous": "Précédent"
 "Next": "Suivant"
+"{1} %count% page|]1,Inf[ %count% pages": "{1} %count% page|]1,Inf[ %count% pages"
 "Footer": "Pied de page"
 "Resources": "Ressources"
 "Powered by %cecil%": "Propulsé par %cecil%"
