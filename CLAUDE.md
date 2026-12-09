@@ -51,6 +51,7 @@ cd demo && cecil build --output=_build && php -S localhost:8000 -t _build
 
 - `cecil serve` does not pick up changes made through the `demo/themes/leon` junction: rebuild instead. Translations are cached: since Cecil 9.12.1 ([Cecil#2512](https://github.com/Cecilapp/Cecil/pull/2512)) an edited translation file is picked up on rebuild, but a new one (new locale) still needs `--clear-cache`. `demo/_site` may be locked by VS Code on Windows, hence `_build`.
 - Check visually with `playwright-cli` (light/dark via `window.colorScheme.set('dark')`, mobile 390×844).
+- README screenshots (`docs/screenshot.png`, `docs/screenshot-dark.png`): the Overview page of the demo (`/docs/getting-started/overview/`), 1440×900. With a French browser, the language banner shows up: run `playwright-cli eval "localStorage.setItem('leon-language','en')"`, then reload. `playwright-cli eval` takes a single JS expression (wrapped in `() => (…)`): statements separated by `;` fail silently, use one call per statement. A favicon is not visible in a page screenshot.
 - Conventions: 2-space indent, LF, Twig files without trailing newline, every UI string in `{% trans %}` + `translations/messages.fr.yml`.
 
 ## Open items
