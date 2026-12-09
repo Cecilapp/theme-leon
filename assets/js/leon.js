@@ -10,7 +10,6 @@
   var ICONS = {
     copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
-    link: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>',
   };
 
   function onReady(fn) {
@@ -263,18 +262,9 @@
     });
   }
 
-  /* Headings permalinks and tables wrappers */
+  /* Tables wrappers */
   function initContent() {
     if (!content) return;
-    content.querySelectorAll('h2[id], h3[id]').forEach(function (heading) {
-      if (heading.closest('.note')) return;
-      var anchor = document.createElement('a');
-      anchor.className = 'leon-anchor';
-      anchor.href = '#' + heading.id;
-      anchor.setAttribute('aria-label', i18n.permalink || 'Permalink to this section');
-      anchor.innerHTML = ICONS.link;
-      heading.appendChild(anchor);
-    });
     content.querySelectorAll('table').forEach(function (table) {
       if (table.parentElement.classList.contains('leon-table')) return;
       var wrapper = document.createElement('div');
