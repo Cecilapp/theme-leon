@@ -193,6 +193,10 @@
       border: 0;
       border-radius: 0;
     }
+    /* the language is already the tab label */
+    & pre[data-lang]::before {
+      content: none;
+    }
   }
 
   /* steps */
