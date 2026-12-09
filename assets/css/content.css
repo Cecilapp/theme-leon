@@ -226,6 +226,17 @@
       tab-size: 2;
       scrollbar-width: thin;
       scrollbar-color: var(--leon-line-strong) transparent;
+      /* language of the code block, set by Cecil (`data-lang`), kept visible on horizontal scroll */
+      &[data-lang]::before {
+        content: attr(data-lang);
+        position: sticky;
+        left: 0;
+        display: block;
+        margin-bottom: 0.5rem;
+        color: var(--leon-faint);
+        font-size: 0.75rem;
+        line-height: 1rem;
+      }
       & code {
         display: block;
         width: fit-content;
