@@ -17,7 +17,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      CECIL_BASEURL: https://cecilapp.github.io/theme-leon/
+      CECIL_BASEURL: https://demo.cecil.app/theme-leon/
     steps:
       - name: Checkout
         uses: actions/checkout@v7
