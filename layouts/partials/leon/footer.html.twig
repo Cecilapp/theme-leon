@@ -18,7 +18,7 @@
   {%- set columns = columns|merge([{title: tab.title, url: tab, links: links|sort_by_weight|map(l => {name: l.sidebar_title ?? l.title, url: l})}]) ~%}
 {%- endfor ~%}
 {%- if site.menus.footer is defined ~%}
-  {%- set columns = columns|merge([{title: 'Resources'|trans, links: site.menus.footer|sort_by_weight|map(e => {name: e.name, url: e.url, external: e.url starts with 'http'})}]) ~%}
+  {%- set columns = columns|merge([{title: 'Resources'|trans, links: site.menus.footer|sort_by_weight|map(e => {name: e.name, url: e.url, external: e.url is external})}]) ~%}
 {%- endif ~%}
     <footer id="footer" class="border-t border-line">
       <div class="leon-container grid gap-12 pt-16 pb-10 lg:grid-cols-[1fr_2fr] lg:gap-8">
