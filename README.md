@@ -2,7 +2,7 @@
 
 _Léon_ is a documentation theme for [Cecil](https://cecil.app), with a warm palette, an editorial typography and everything a technical documentation needs: tabs, sidebar, table of contents, search, content components and AI friendly pages.
 
-**[Demo](https://cecilapp.github.io/theme-leon/)**
+**[Demo](https://demo.cecil.app/theme-leon/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
