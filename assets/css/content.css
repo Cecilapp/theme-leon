@@ -91,7 +91,8 @@
     & :is(h2, h3, h4) + * {
       margin-top: 0;
     }
-    & .leon-anchor {
+    /* empty permalink added by Cecil to the headings (`pages.body.anchors`) */
+    & .heading-anchor {
       position: absolute;
       top: 50%;
       left: -1.75rem;
@@ -102,18 +103,23 @@
       height: 1.5rem;
       border-radius: 0.375rem;
       color: var(--leon-faint);
+      text-decoration: none;
       opacity: 0;
       transform: translateY(-50%);
       transition: opacity 0.15s;
+      &::after {
+        content: '';
+        width: 0.875rem;
+        height: 0.875rem;
+        background-color: currentColor;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E") center / contain no-repeat;
+      }
       &:hover {
         color: var(--leon-ink);
         background-color: var(--leon-subtle);
       }
-      &:focus-visible {
-        opacity: 1;
-      }
     }
-    & :is(h2, h3, h4):hover .leon-anchor {
+    & :is(h2, h3, h4):hover .heading-anchor {
       opacity: 1;
     }
 
