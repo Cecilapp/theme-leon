@@ -77,6 +77,18 @@ output:
 
 Pour retirer un format de sortie, passez-le à `false` : un tableau de booléens ajoute ou retire un format sans remplacer les autres.
 
+## Images Open Graph
+
+Le thème composant [Open Graph image](https://github.com/Cecilapp/theme-ogimage) génère l'image affichée quand une page est partagée (titre, auteur et titre du site), sur un fond aux couleurs de Léon :
+
+```yaml
+ogimage:
+  background: leon-ogimage.png # 1200 × 628
+  color: '#141413'             # couleur du texte
+```
+
+Définissez vos propres `background` et `color` si vous changez la couleur d'accent, ou désactivez les images avec `ogimage.enabled: false`. Une page avec une `image` dans son front matter la conserve. La génération nécessite l'extension PHP GD avec FreeType (sinon un avertissement est journalisé et aucune image n'est générée).
+
 ## Coloration syntaxique
 
 Les blocs de code sont colorés par highlight.php par défaut. Léon met aussi en forme le résultat de tempest/highlight, plus rapide mais limité aux langages du web :

@@ -12,11 +12,9 @@ social:
     url: https://github.com/Cecilapp/theme-leon
   opencollective:
     url: https://opencollective.com/cecil
-# `themes/leon` links to the root of this repository (see `link.php`)
+# `themes/leon` links to the root of this repository (see `link.php`); `flexsearch`, `darkmodetoggle` and `ogimage` are required by Léon
 theme:
   - leon
-  - flexsearch
-  - darkmodetoggle
   - pele
 language: en
 languages:

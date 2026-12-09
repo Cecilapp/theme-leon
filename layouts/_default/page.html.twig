@@ -33,7 +33,8 @@
     <script>document.documentElement.classList.add('leon-js')</script>
     {#- dark mode, applied before the first paint (https://github.com/Cecilapp/theme-darkmodetoggle) ~#}
     {{- include('partials/darkmodetoggle-head.html.twig', {site}, with_context = false, ignore_missing = true) ~}}
-    {{- include('partials/metatags.html.twig', {page, site}, with_context = false) ~}}
+    {#- Open Graph image generated for the page (https://github.com/Cecilapp/theme-ogimage) ~#}
+    {{- include('partials/metatags.html.twig', {page, site, image: og_image(page)}, with_context = false) ~}}
     {%- block head_css ~%}
     {{- include('partials/leon/fonts.html.twig', {site}, with_context = false) ~}}
     {%- set flexsearch_css = asset('flexsearch/flexsearch.css', {ignore_missing: true}) ~%}

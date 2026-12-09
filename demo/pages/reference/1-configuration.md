@@ -77,6 +77,18 @@ output:
 
 To remove an output format, set it to `false`: a map of booleans adds or removes a format without replacing the others.
 
+## Open Graph images
+
+The [Open Graph image](https://github.com/Cecilapp/theme-ogimage) component theme generates the image displayed when a page is shared (title, author and site title), on a background in the colors of Léon:
+
+```yaml
+ogimage:
+  background: leon-ogimage.png # 1200 × 628
+  color: '#141413'             # text color
+```
+
+Set your own `background` and `color` if you change the accent color, or disable the images with `ogimage.enabled: false`. A page with an `image` in its front matter keeps it. The generation requires the PHP GD extension with FreeType support (otherwise a warning is logged and no image is generated).
+
 ## Syntax highlighting
 
 Code blocks are highlighted by highlight.php by default. Léon also styles the output of tempest/highlight, faster but limited to the languages of the web:

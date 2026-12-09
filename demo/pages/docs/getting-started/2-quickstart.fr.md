@@ -18,14 +18,12 @@ php cecil.phar new:site
 composer require cecil/theme-leon
 ```
 
-#### Activer les thèmes
-Ajoutez Léon et ses composants à `cecil.yml` :
+#### Activer le thème
+Ajoutez Léon à `cecil.yml` (ses thèmes composants sont activés avec lui) :
 
 ```yaml
 theme:
   - leon
-  - flexsearch
-  - darkmodetoggle
 ```
 
 Rien d'autre à configurer : Léon trie les pages par poids et ajoute leur version Markdown et le fichier `llms.txt` (voir [Configuration](../../reference/1-configuration.fr.md#options-de-cecil)).
