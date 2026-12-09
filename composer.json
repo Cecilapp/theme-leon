@@ -5,7 +5,7 @@
   "keywords": ["Cecil", "theme", "documentation", "docs"],
   "license": "MIT",
   "require": {
-    "cecil/theme-installer": "^1.4||^2.0",
+    "cecil/theme-installer": "^2.1",
     "cecil/theme-flexsearch": "^1.2",
     "cecil/theme-darkmodetoggle": "^1.0"
   },
@@ -21,6 +21,9 @@
     "css:watch": "tailwind-builder ./assets/css/tailwind.css --output=./assets/leon.css --watch"
   },
   "extra": {
+    "cecil": {
+      "theme-name": "leon"
+    },
     "name": "leon",
     "branch-alias": {
       "dev-main": "1.x-dev"
