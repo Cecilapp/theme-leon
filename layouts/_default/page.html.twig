@@ -52,10 +52,10 @@
   </head>
   <body class="{% block body_class %}{% if has_sidebar %}has-sidebar{% endif %}{% endblock %} bg-page font-sans text-body antialiased">
     {#- AI agents ~#}
-    {%- if 'llms' in site.output.pagetypeformats.homepage ?? [] ~%}
+    {%- if 'llms' in (site.output.pagetypeformats.homepage ?? []) ~%}
     <div class="hidden" aria-hidden="true">
       {%- trans with {'%url%': url('llms.txt', {canonical: true})} %}For AI agents: visit %url% for an index of all pages formatted in Markdown.{% endtrans %}
-      {%- if 'markdown' in site.output.pagetypeformats.page ?? [] %} {% trans %}Append .md to any page URL to get its Markdown version.{% endtrans %}{% endif ~%}
+      {%- if 'markdown' in (site.output.pagetypeformats.page ?? []) %} {% trans %}Append .md to any page URL to get its Markdown version.{% endtrans %}{% endif ~%}
     </div>
     {%- endif ~%}
     {#- `skip_link_target`: set by the child templates without an article (home, 404) ~#}

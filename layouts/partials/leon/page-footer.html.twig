@@ -6,7 +6,7 @@
             {%- if github.repo|default or last_updated ~%}
             <div class="flex flex-col gap-2 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
               {%- if github.repo|default and page.filepath|default ~%}
-              {%- set github_path = github.path|default('pages')|trim('/') ~%}
+              {%- set github_path = (github.path ?? 'pages')|trim('/') ~%}
               <a href="{{ github.repo|trim('/', 'right') }}/edit/{{ github.branch|default('main') }}/{% if github_path %}{{ github_path }}/{% endif %}{{ page.filepath|replace({'\\': '/'}) }}" class="inline-flex items-center gap-1.5 hover:text-ink" rel="noopener">
                 {{- leon_macros.icon('pencil', 'size-3.5') -}}
                 <span>{% trans %}Edit this page{% endtrans %}</span>

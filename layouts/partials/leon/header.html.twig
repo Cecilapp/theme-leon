@@ -17,8 +17,7 @@
         {%- if menu_links|default([])|length > 0 ~%}
         <nav class="hidden items-center gap-6 xl:flex" aria-label="{% trans %}Main menu{% endtrans %}">
           {%- for entry in menu_links ~%}
-          {%- set external = entry.url starts with 'http' ~%}
-          <a href="{{ url(entry.url) }}" class="text-[15px] font-medium text-ink hover:text-muted"{% if external %} rel="noopener"{% endif %}{% if url(entry.url) == url(page) %} aria-current="page"{% endif %}>{{ entry.name }}</a>
+                    <a href="{{ url(entry.url) }}" class="text-[15px] font-medium text-ink hover:text-muted"{% if entry.url is external %} rel="noopener"{% endif %}{% if url(entry.url) == url(page) %} aria-current="page"{% endif %}>{{ entry.name }}</a>
           {%- endfor ~%}
         </nav>
         {%- endif ~%}
