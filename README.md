@@ -246,7 +246,7 @@ If the logo already contains the name of the site, hide the title with `leon.hea
 
 #### Favicon
 
-Léon ships a default favicon, `assets/favicon.svg` (a Newsreader "L" on the clay accent), added by the Cecil `metatags` partial. To use your own, add an `assets/favicon.svg` file to the site: it replaces the theme's one. A site `favicon.png` or `favicon.ico` is added to the default SVG favicon (which modern browsers prefer), not replaced: provide a `favicon.svg` too, or disable favicons with `metatags.favicon: false`.
+Léon ships a default favicon (a Newsreader "L" on the clay accent), added by the Cecil `metatags` partial: `assets/favicon.svg` for browsers, and `assets/favicon.png` (512 × 512, square: iOS and Android round the corners) from which Cecil generates the PNG icons, including the `apple-touch-icon` of iOS. To use your own, add both files to the `assets/` directory of the site: each one replaces the theme's one (with only a `favicon.png`, browsers would keep the theme's SVG). Disable favicons with `metatags.favicon: false`.
 
 #### Menus and footer
 
