@@ -7,8 +7,7 @@ pages:
     highlight:
       enabled: true
     images:
-      caption:
-        enabled: true
+      caption: true  # puts images in a <figure> with their title as <figcaption>
     links:
       embed:
         enabled: true
