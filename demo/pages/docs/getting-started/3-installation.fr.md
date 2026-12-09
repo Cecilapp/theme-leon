@@ -9,18 +9,22 @@ updated: 2026-10-21
 composer require cecil/theme-leon
 ```
 
-Composer installe Léon dans `themes/leon`, et ses dépendances dans `themes/flexsearch` et `themes/darkmodetoggle`.
+Composer installe Léon dans `themes/leon`, et ses dépendances dans `themes/flexsearch`, `themes/darkmodetoggle` et `themes/ogimage`.
+
+:::note
+Le fichier `composer.json` du site doit autoriser le plugin d'installation des thèmes : `"config": {"allow-plugins": {"cecil/theme-installer": true}}`.
+:::
 
 ## Manuellement
 
 Téléchargez la [dernière version](https://github.com/Cecilapp/theme-leon/releases/latest/) et décompressez-la dans `themes/leon`.
 
 :::warning
-Les dépendances de thèmes ne sont pas résolues automatiquement : téléchargez aussi les thèmes [FlexSearch](https://github.com/Cecilapp/theme-flexsearch) et [Dark mode toggle](https://github.com/Cecilapp/theme-darkmodetoggle).
+Téléchargez aussi les thèmes [FlexSearch](https://github.com/Cecilapp/theme-flexsearch), [Dark mode toggle](https://github.com/Cecilapp/theme-darkmodetoggle) et [Open Graph image](https://github.com/Cecilapp/theme-ogimage), dans `themes/flexsearch`, `themes/darkmodetoggle` et `themes/ogimage` : Léon les active, la génération échoue s'il en manque un.
 :::
 
 ## Prérequis
 
 | Logiciel | Version |
 | -------- | ------- |
-| Cecil    | 9.18.0+ |
+| Cecil    | 9.29.0+ |

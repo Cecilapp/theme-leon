@@ -18,14 +18,12 @@ php cecil.phar new:site
 composer require cecil/theme-leon
 ```
 
-#### Enable the themes
-Add Léon and its components to `cecil.yml`:
+#### Enable the theme
+Add Léon to `cecil.yml` (its component themes are enabled with it):
 
 ```yaml
 theme:
   - leon
-  - flexsearch
-  - darkmodetoggle
 ```
 
 Nothing else to configure: Léon sorts the pages by weight and adds their Markdown version and the `llms.txt` file (see [Configuration](../../reference/1-configuration.md#cecil-options)).

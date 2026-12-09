@@ -23,7 +23,7 @@ unzip leon.zip -d themes/leon
 Then [continue with the Quickstart →](../quickstart/)
 
 :::info
-Léon requires the [FlexSearch](https://github.com/Cecilapp/theme-flexsearch) and [Dark mode toggle](https://github.com/Cecilapp/theme-darkmodetoggle) component themes.
+Léon requires the [FlexSearch](https://github.com/Cecilapp/theme-flexsearch), [Dark mode toggle](https://github.com/Cecilapp/theme-darkmodetoggle) and [Open Graph image](https://github.com/Cecilapp/theme-ogimage) component themes, enabled with it.
 :::
 
 ## What you can do
