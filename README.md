@@ -23,7 +23,7 @@ _Léon_ is a documentation theme for [Cecil](https://cecil.app), with a warm pal
 - Home page with a hero and cards
 - Configurable accent color and fonts, design tokens as CSS custom properties
 - Bundled fonts ([Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) and [Newsreader](https://github.com/productiontype/Newsreader), SIL Open Font License)
-- SEO and social tags with the Cecil built-in `metatags` partial
+- SEO and social tags with the Cecil built-in `metatags` partial, and a default favicon
 - Optional [PWA](https://github.com/Cecilapp/theme-pwa) support
 - Translated in English and French, with an optional suggestion of the page translation matching the browser language
 
@@ -243,6 +243,10 @@ logo:
 ```
 
 If the logo already contains the name of the site, hide the title with `leon.header.title: false`.
+
+#### Favicon
+
+Léon ships a default favicon, `assets/favicon.svg` (a Newsreader "L" on the clay accent), added by the Cecil `metatags` partial. To use your own, add an `assets/favicon.svg` file to the site: it replaces the theme's one. A site `favicon.png` or `favicon.ico` is added to the default SVG favicon (which modern browsers prefer), not replaced: provide a `favicon.svg` too, or disable favicons with `metatags.favicon: false`.
 
 #### Menus and footer
 
